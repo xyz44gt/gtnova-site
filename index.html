@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>GTNOVA | Galactic Meme Evolution</title>
+
+<meta name="description" content="GTNOVA is a next-generation digital meme asset built on GT Layer. Futuristic, community-driven, and designed for galactic expansion.">
+<meta name="keywords" content="GTNOVA, crypto, meme token, GT Layer, blockchain, digital asset">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Orbitron',sans-serif;}
+html,body{background:#000;color:#fff;scroll-behavior:smooth;overflow-x:hidden;}
+
+body{
+background:radial-gradient(circle at 30% 20%,#111133,#000);
+}
+
+/* STAR CANVAS */
+canvas{
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+z-index:-1;
+}
+
+/* NAVBAR */
+nav{
+position:fixed;
+top:0;width:100%;
+padding:20px 40px;
+display:flex;
+justify-content:space-between;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav a{
+color:#00bfff;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+section{
+padding:140px 20px;
+max-width:1100px;
+margin:auto;
+text-align:center;
+}
+
+h1{
+font-size:4rem;
+background:linear-gradient(90deg,#00bfff,#ffffff);
+-webkit-background-clip:text;
+color:transparent;
+text-shadow:0 0 40px #00bfff;
+}
+
+h2{
+font-size:2.5rem;
+margin-bottom:30px;
+background:linear-gradient(90deg,#ffdd00,#ffffff);
+-webkit-background-clip:text;
+color:transparent;
+}
+
+p{
+line-height:1.8;
+margin-bottom:20px;
+opacity:0.9;
+}
+
+.btn{
+margin-top:20px;
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:linear-gradient(45deg,#00bfff,#ffdd00);
+color:black;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+.btn:hover{transform:scale(1.1);box-shadow:0 0 25px #00bfff;}
+
+.card-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+padding:30px;
+border-radius:20px;
+backdrop-filter:blur(10px);
+}
+
+/* COUNTDOWN */
+.countdown{
+font-size:2rem;
+margin-top:30px;
+color:#ffdd00;
+}
+
+/* FAQ */
+.faq{
+text-align:left;
+max-width:800px;
+margin:auto;
+margin-top:40px;
+}
+
+.faq h3{
+margin-top:20px;
+color:#00bfff;
+}
+
+footer{
+text-align:center;
+padding:60px 20px;
+opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="stars"></canvas>
+
+<nav>
+<div><b>GTNOVA</b></div>
+<div>
+<a href="#about">About</a>
+<a href="#tokenomics">Tokenomics</a>
+<a href="#roadmap">Roadmap</a>
+<a href="#faq">FAQ</a>
+</div>
+</nav>
+
+<section>
+<h1> GTNOVA</h1>
+<p>
+A Futuristic Meme-Powered Digital Asset Built on GT Layer Network.
+</p>
+<p>
+Serious vision. Galactic ambition. Community dominance.
+</p>
+<button class="btn">Join The Movement</button>
+
+<div class="countdown" id="countdown"></div>
+</section>
+
+<section id="about">
+<h2> About GTNOVA</h2>
+<p>
+GTNOVA combines meme culture with strategic blockchain growth.
+Built within the GT ecosystem, it aims to establish a powerful digital presence through transparency, structured liquidity, and long-term expansion.
+</p>
+<p>
+This is not random hype. This is calculated cosmic expansion.
+</p>
+</section>
+
+<section id="tokenomics">
+<h2> Tokenomics</h2>
+<div class="card-grid">
+<div class="card">
+<h3>Total Supply</h3>
+<p>1,000,000,000 GTNOVA</p>
+</div>
+<div class="card">
+<h3>Liquidity</h3>
+<p>Strengthened progressively during launch phase.</p>
+</div>
+<div class="card">
+<h3>Community Rewards</h3>
+<p>Encouraging loyal participation and ecosystem growth.</p>
+</div>
+<div class="card">
+<h3>Marketing Allocation</h3>
+<p>Global awareness strategy and expansion campaign.</p>
+</div>
+</div>
+</section>
+
+<section id="roadmap">
+<h2> Roadmap</h2>
+<p><b>Phase 1:</b> Contract Deployment & Initial Community</p>
+<p><b>Phase 2:</b> Liquidity Enhancement & Awareness</p>
+<p><b>Phase 3:</b> Exchange Integration & Strategic Expansion</p>
+<p><b>Phase 4:</b> Ecosystem Utility Development</p>
+</section>
+
+<section id="faq">
+<h2> FAQ</h2>
+<div class="faq">
+<h3>What network is GTNOVA built on?</h3>
+<p>GTNOVA operates on the GT Layer infrastructure.</p>
+
+<h3>Is liquidity locked?</h3>
+<p>Liquidity strengthening is ongoing during the structured launch process.</p>
+
+<h3>What makes GTNOVA different?</h3>
+<p>It merges meme appeal with strategic ecosystem positioning.</p>
+
+<h3>Is this financial advice?</h3>
+<p>No. Participants should conduct independent research before engaging.</p>
+</div>
+</section>
+
+<section>
+<h2> Disclaimer</h2>
+<p>
+Digital assets involve significant risk and volatility. Participation should be based on independent evaluation and risk tolerance.
+</p>
+</section>
+
+<footer>
+© 2026 GTNOVA – Built on GT Layer. Galactic Expansion Protocol.
+</footer>
+
+<script>
+/* STAR FIELD */
+const canvas=document.getElementById("stars");
+const ctx=canvas.getContext("2d");
+function resize(){canvas.width=innerWidth;canvas.height=innerHeight;}
+resize();window.onresize=resize;
+
+let stars=[];
+for(let i=0;i<300;i++){
+stars.push({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:Math.random()*1.5,d:Math.random()*0.5});
+}
+
+function animate(){
+ctx.clearRect(0,0,canvas.width,canvas.height);
+ctx.fillStyle="white";
+stars.forEach(s=>{
+ctx.beginPath();
+ctx.arc(s.x,s.y,s.r,0,Math.PI*2);
+ctx.fill();
+s.y+=s.d;
+if(s.y>canvas.height){s.y=0;s.x=Math.random()*canvas.width;}
+});
+requestAnimationFrame(animate);
+}
+animate();
+
+/* COUNTDOWN */
+var launchDate=new Date("2026-06-01").getTime();
+var x=setInterval(function(){
+var now=new Date().getTime();
+var distance=launchDate-now;
+
+var days=Math.floor(distance/(1000*60*60*24));
+var hours=Math.floor((distance%(1000*60*60*24))/(1000*60*60));
+var minutes=Math.floor((distance%(1000*60*60))/(1000*60));
+var seconds=Math.floor((distance%(1000*60))/1000);
+
+document.getElementById("countdown").innerHTML=
+"Launch In: "+days+"d "+hours+"h "+minutes+"m "+seconds+"s ";
+
+if(distance<0){
+clearInterval(x);
+document.getElementById("countdown").innerHTML="LAUNCHED";
+}
+},1000);
+</script>
+
+</body>
+</html>
